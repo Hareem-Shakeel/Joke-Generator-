@@ -1,0 +1,12 @@
+{
+  "name": "mini-project",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "\"Hareem Shakeel\"",
+  "type": "module",
+  "main": "joke_generator.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
